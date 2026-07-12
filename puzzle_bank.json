@@ -1,0 +1,330 @@
+{
+  "pattern": {
+    "kid_5_9": [
+      {
+        "prompt": "Look at the shapes: circle, circle, square, circle, circle, square, ... What comes next?",
+        "options": ["Circle", "Square", "Triangle", "Star"],
+        "correct_index": 0,
+        "explanation": "The pattern repeats two circles then a square, so it starts over with a circle."
+      },
+      {
+        "prompt": "Count the pattern: 2, 4, 6, 8, ? What number comes next?",
+        "options": ["9", "10", "12", "14"],
+        "correct_index": 1,
+        "explanation": "Each number goes up by 2, so 8 + 2 = 10."
+      },
+      {
+        "prompt": "Look at the row of fruit: apple, apple, banana, apple, apple, banana, apple, apple, ? What comes next?",
+        "options": ["Apple", "Banana", "Orange", "Grape"],
+        "correct_index": 1,
+        "explanation": "Every third fruit is a banana, and the next spot is the third one."
+      }
+    ],
+    "kid_10_13": [
+      {
+        "prompt": "Sequence: 3, 6, 12, 24, ? What is the next number?",
+        "options": ["30", "36", "48", "44"],
+        "correct_index": 2,
+        "explanation": "Each number doubles the one before it, so 24 x 2 = 48."
+      },
+      {
+        "prompt": "Letters: A, C, E, G, ? Which letter comes next?",
+        "options": ["H", "I", "J", "K"],
+        "correct_index": 1,
+        "explanation": "The pattern skips one letter each time: A, C, E, G, I."
+      },
+      {
+        "prompt": "A triangle rotates: it points up, then right, then down, then left, then up again. If it just pointed left, which way does it point next?",
+        "options": ["Up", "Down", "Right", "Left"],
+        "correct_index": 0,
+        "explanation": "The cycle repeats every 4 steps: up, right, down, left, up."
+      }
+    ],
+    "teen_14_17": [
+      {
+        "prompt": "Sequence: 1, 1, 2, 3, 5, 8, ? What comes next in this famous number sequence?",
+        "options": ["11", "12", "13", "14"],
+        "correct_index": 2,
+        "explanation": "This is the Fibonacci sequence: each number is the sum of the two before it, so 5 + 8 = 13."
+      },
+      {
+        "prompt": "Sequence: 2, 6, 12, 20, 30, ? The differences between numbers increase by 2 each time. What's next?",
+        "options": ["40", "42", "44", "36"],
+        "correct_index": 1,
+        "explanation": "The gaps are 4, 6, 8, 10, 12, so 30 + 12 = 42."
+      },
+      {
+        "prompt": "Going backwards through the alphabet: Z, Y, X, W, V, ? What comes next?",
+        "options": ["U", "T", "S", "R"],
+        "correct_index": 0,
+        "explanation": "Each letter steps back by one in the alphabet, so V is followed by U."
+      }
+    ],
+    "adult": [
+      {
+        "prompt": "Sequence: 100, 50, 25, 12.5, ? What comes next?",
+        "options": ["6.25", "5", "10", "8"],
+        "correct_index": 0,
+        "explanation": "Each number is half of the one before it, so 12.5 / 2 = 6.25."
+      },
+      {
+        "prompt": "Number pattern: 7, 14, 28, 56, ? What's next?",
+        "options": ["84", "100", "112", "98"],
+        "correct_index": 2,
+        "explanation": "Each number doubles the one before it, so 56 x 2 = 112."
+      },
+      {
+        "prompt": "Weekday abbreviations: M, T, W, T, F, ? What comes next?",
+        "options": ["S", "Su", "M", "T"],
+        "correct_index": 0,
+        "explanation": "Following Friday in the week comes Saturday, abbreviated S."
+      }
+    ]
+  },
+  "riddle": {
+    "kid_5_9": [
+      {
+        "prompt": "I am yellow and curved. Monkeys love to eat me. What am I?",
+        "options": ["Apple", "Banana", "Grape", "Lemon"],
+        "correct_index": 1,
+        "explanation": "A banana is yellow, curved, and a favorite snack for monkeys."
+      },
+      {
+        "prompt": "I have four legs and I bark. What am I?",
+        "options": ["Cat", "Bird", "Dog", "Fish"],
+        "correct_index": 2,
+        "explanation": "Dogs have four legs and bark."
+      },
+      {
+        "prompt": "I am cold, white, and fall from the sky in winter. What am I?",
+        "options": ["Rain", "Snow", "Sun", "Sand"],
+        "correct_index": 1,
+        "explanation": "Snow is cold, white, and falls from the sky in winter."
+      }
+    ],
+    "kid_10_13": [
+      {
+        "prompt": "I have keys but no locks, space but no room, and you can enter but not go inside. What am I?",
+        "options": ["A house", "A keyboard", "A map", "A car"],
+        "correct_index": 1,
+        "explanation": "A keyboard has keys and a space bar, and you press \"enter\" on it."
+      },
+      {
+        "prompt": "The more you take, the more you leave behind. What am I?",
+        "options": ["Money", "Footsteps", "Time", "Shadows"],
+        "correct_index": 1,
+        "explanation": "Every step you take leaves a footstep behind you."
+      },
+      {
+        "prompt": "What has hands but cannot clap?",
+        "options": ["A robot", "A clock", "A glove", "A statue"],
+        "correct_index": 1,
+        "explanation": "A clock has hands (the hour and minute hands) but can't clap them together."
+      }
+    ],
+    "teen_14_17": [
+      {
+        "prompt": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+        "options": ["The letter M", "Time", "A second", "A wish"],
+        "correct_index": 0,
+        "explanation": "The letter M appears once in \"minute\", twice in \"moment\", and not at all in \"a thousand years\"."
+      },
+      {
+        "prompt": "I am not alive, but I grow. I don't have lungs, but I need air. I don't have a mouth, but water kills me. What am I?",
+        "options": ["A plant", "Fire", "A cloud", "Ice"],
+        "correct_index": 1,
+        "explanation": "Fire spreads (grows), needs oxygen to burn, and is extinguished by water."
+      },
+      {
+        "prompt": "What can travel around the world while staying in a corner?",
+        "options": ["A satellite", "A stamp", "A map", "A coin"],
+        "correct_index": 1,
+        "explanation": "A postage stamp sits in the corner of an envelope as it travels around the world."
+      }
+    ],
+    "adult": [
+      {
+        "prompt": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
+        "options": ["A ghost", "An echo", "A shadow", "A whisper"],
+        "correct_index": 1,
+        "explanation": "An echo repeats sound without a mouth or ears, and can seem to travel on the wind."
+      },
+      {
+        "prompt": "The person who makes it, sells it. The person who buys it never uses it. The person who uses it never knows they're using it. What is it?",
+        "options": ["A coffin", "A candle", "A key", "A book"],
+        "correct_index": 0,
+        "explanation": "A coffin is made and sold by others, bought by grieving family, and used by the deceased, who never knows."
+      },
+      {
+        "prompt": "What has a neck but no head, arms but no hands, and wears a cap?",
+        "options": ["A shirt", "A bottle", "A jacket", "A scarecrow"],
+        "correct_index": 1,
+        "explanation": "A bottle has a neck and a cap, but no head or hands."
+      }
+    ]
+  },
+  "logic": {
+    "kid_5_9": [
+      {
+        "prompt": "Mia has 3 red balloons and 2 blue balloons. How many balloons does she have in total?",
+        "options": ["4", "5", "6", "3"],
+        "correct_index": 1,
+        "explanation": "3 red balloons plus 2 blue balloons equals 5 balloons."
+      },
+      {
+        "prompt": "Tom is taller than Sam. Sam is taller than Amy. Who is the shortest?",
+        "options": ["Tom", "Sam", "Amy", "They are the same"],
+        "correct_index": 2,
+        "explanation": "Since Tom is tallest and Sam is in the middle, Amy must be the shortest."
+      },
+      {
+        "prompt": "There are 4 ducks in a pond. 2 more ducks join them. How many ducks are in the pond now?",
+        "options": ["4", "5", "6", "7"],
+        "correct_index": 2,
+        "explanation": "4 ducks plus 2 more ducks equals 6 ducks."
+      }
+    ],
+    "kid_10_13": [
+      {
+        "prompt": "Three friends, Alex, Ben, and Cara, each have a different pet: a dog, a cat, and a fish. Alex doesn't have the dog. Ben doesn't have the fish or the dog. Who has the dog?",
+        "options": ["Alex", "Ben", "Cara", "No one"],
+        "correct_index": 2,
+        "explanation": "Since Alex and Ben don't have the dog, by elimination Cara must have it."
+      },
+      {
+        "prompt": "If all cats are animals, and Whiskers is a cat, what can you conclude?",
+        "options": ["Whiskers is an animal", "Whiskers is a dog", "All animals are cats", "Whiskers is not an animal"],
+        "correct_index": 0,
+        "explanation": "Since all cats are animals and Whiskers is a cat, Whiskers must be an animal."
+      },
+      {
+        "prompt": "Five kids are in a race. Zoe finished before Max. Max finished before Lily. Who finished first among these three?",
+        "options": ["Max", "Lily", "Zoe", "Can't tell"],
+        "correct_index": 2,
+        "explanation": "Zoe finished before both Max and Lily, so Zoe was first among the three."
+      }
+    ],
+    "teen_14_17": [
+      {
+        "prompt": "In a group of 4 people, everyone shakes hands with everyone else exactly once. How many handshakes happen in total?",
+        "options": ["4", "6", "8", "12"],
+        "correct_index": 1,
+        "explanation": "Each of the 4 people shakes hands with 3 others, giving 12 handshakes, but each is counted twice, so 12 / 2 = 6."
+      },
+      {
+        "prompt": "It's true that all squares are rectangles, but not all rectangles are squares. Which statement is definitely true?",
+        "options": ["Every rectangle is a square", "Every square is a rectangle", "No rectangles are squares", "Squares and rectangles are unrelated"],
+        "correct_index": 1,
+        "explanation": "The statement directly tells us every square is a rectangle, just not the reverse."
+      },
+      {
+        "prompt": "A train leaves at 3:00 pm and travels for 2 hours, then stops for 30 minutes, then travels for 1 more hour. What time does it arrive?",
+        "options": ["6:00 pm", "6:30 pm", "7:00 pm", "5:30 pm"],
+        "correct_index": 1,
+        "explanation": "3:00 pm + 2 hours = 5:00 pm, + 30 minutes = 5:30 pm, + 1 hour = 6:30 pm."
+      }
+    ],
+    "adult": [
+      {
+        "prompt": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?",
+        "options": ["$0.10", "$0.05", "$1.00", "$0.15"],
+        "correct_index": 1,
+        "explanation": "If the ball is $0.05, the bat is $1.05, and together they total $1.10."
+      },
+      {
+        "prompt": "All roses are flowers. Some flowers fade quickly. Can we conclude that some roses fade quickly?",
+        "options": ["Yes, definitely", "No, not necessarily", "All roses fade quickly", "None of the flowers are roses"],
+        "correct_index": 1,
+        "explanation": "The flowers that fade quickly might not include any roses at all, so it doesn't necessarily follow."
+      },
+      {
+        "prompt": "A clock shows 3:15. What is the approximate angle between the hour and minute hands?",
+        "options": ["0 degrees", "7.5 degrees", "30 degrees", "90 degrees"],
+        "correct_index": 1,
+        "explanation": "At 3:15, the hour hand has moved slightly past the 3, leaving about a 7.5 degree gap from the minute hand at the 3."
+      }
+    ]
+  },
+  "estimate": {
+    "kid_5_9": [
+      {
+        "prompt": "About how many days are there in one week?",
+        "correct_value": 7,
+        "unit": "days",
+        "explanation": "A week has 7 days: Monday through Sunday."
+      },
+      {
+        "prompt": "About how many legs does a spider have?",
+        "correct_value": 8,
+        "unit": "legs",
+        "explanation": "Spiders have 8 legs, unlike insects which have 6."
+      },
+      {
+        "prompt": "About how many crayons are usually in a big box of crayons?",
+        "correct_value": 24,
+        "unit": "crayons",
+        "explanation": "Big crayon boxes commonly come in packs of 24."
+      }
+    ],
+    "kid_10_13": [
+      {
+        "prompt": "About how tall is an adult giraffe, in meters?",
+        "correct_value": 5,
+        "unit": "meters",
+        "explanation": "Adult giraffes are typically around 5 meters tall."
+      },
+      {
+        "prompt": "About how many bones are in the adult human body?",
+        "correct_value": 206,
+        "unit": "bones",
+        "explanation": "An adult human skeleton has 206 bones."
+      },
+      {
+        "prompt": "About how fast can a cheetah run, in kilometers per hour?",
+        "correct_value": 100,
+        "unit": "km/h",
+        "explanation": "Cheetahs can reach speeds around 100 km/h, the fastest land animal."
+      }
+    ],
+    "teen_14_17": [
+      {
+        "prompt": "About how far is the Moon from Earth, in kilometers?",
+        "correct_value": 384400,
+        "unit": "km",
+        "explanation": "The Moon is about 384,400 km from Earth on average."
+      },
+      {
+        "prompt": "About what percentage of Earth's surface is covered by water?",
+        "correct_value": 71,
+        "unit": "%",
+        "explanation": "About 71% of Earth's surface is covered by water."
+      },
+      {
+        "prompt": "About how many living languages are spoken in the world today?",
+        "correct_value": 7000,
+        "unit": "languages",
+        "explanation": "There are roughly 7,000 living languages spoken today."
+      }
+    ],
+    "adult": [
+      {
+        "prompt": "About how many kilometers is the circumference of the Earth?",
+        "correct_value": 40075,
+        "unit": "km",
+        "explanation": "Earth's circumference is about 40,075 km around the equator."
+      },
+      {
+        "prompt": "About what percentage of the human body is water?",
+        "correct_value": 60,
+        "unit": "%",
+        "explanation": "The human body is roughly 60% water on average in adults."
+      },
+      {
+        "prompt": "About how many people live in Tokyo's greater metropolitan area, in millions?",
+        "correct_value": 37,
+        "unit": "million",
+        "explanation": "Greater Tokyo has roughly 37 million people, the largest metro area in the world."
+      }
+    ]
+  }
+}
